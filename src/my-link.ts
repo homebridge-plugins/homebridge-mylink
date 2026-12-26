@@ -16,11 +16,16 @@ class ConnectionManager {
     }
     this.timeout = setTimeout(() => {
       if (this.socketPromise) {
-        this.socketPromise.then((socket) => {
-          if (!socket.destroyed) {
-            socket.destroy()
-          }
-        })
+        this.socketPromise
+          .then((socket) => {
+            if (!socket.destroyed) {
+              socket.destroy()
+            }
+          })
+          // A failed connection (e.g. ETIMEDOUT) is already reported to the
+          // caller of send(). Without this catch it also becomes an unhandled
+          // rejection here, which exits the whole Homebridge process.
+          .catch(() => undefined)
       }
     }, 60000)
 
