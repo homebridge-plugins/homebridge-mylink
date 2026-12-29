@@ -1,7 +1,7 @@
 # homebridge-mylink
 
 [![npm](https://badgen.net/npm/v/homebridge-mylink)](https://www.npmjs.com/package/homebridge-mylink)
-[![verified-by-homebridge](https://badgen.net/badge/homebridge/verified/purple)](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)
+[![certified-by-homebridge](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/homebridge/plugins/latest/assets/badges/homebridge-mylink.json&style=flat)](https://github.com/homebridge/plugins/wiki/Certified-by-Homebridge)
 
 Somfy myLink plugin for [Homebridge](https://github.com/nfarina/homebridge)
 
